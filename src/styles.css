@@ -1,0 +1,104 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --color-bg: #f3eee6;
+  --color-surface: #fbfaf6;
+  --color-paper: #f7f2ea;
+  --color-fg: #1c1915;
+  --color-muted: #6b655c;
+  --color-subtle: #8a847a;
+  --color-accent: #24564a;
+  --color-accent-hover: #1c453b;
+  --color-accent-fg: #f6f1e8;
+  --color-accent-soft: #dce8e3;
+  --color-border: #e4ddd2;
+  --color-success: #2f6b4f;
+  --color-success-soft: #dce8e0;
+  --color-danger: #8f3a32;
+  --color-danger-soft: #f3e4e1;
+  --color-ring: #24564a;
+
+  --font-display: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --font-sans: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --font-arabic: "Noto Naskh Arabic", "Amiri", "Times New Roman", serif;
+
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-2xl: 28px;
+
+  --shadow-border: 0px 0px 0px 1px rgba(28, 25, 21, 0.06),
+    0px 1px 2px -1px rgba(28, 25, 21, 0.06), 0px 2px 4px 0px rgba(28, 25, 21, 0.04);
+  --shadow-border-hover: 0px 0px 0px 1px rgba(28, 25, 21, 0.08),
+    0px 1px 2px -1px rgba(28, 25, 21, 0.08), 0px 2px 4px 0px rgba(28, 25, 21, 0.06);
+
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-smooth-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --motion-micro: 80ms;
+  --motion-quick: 150ms;
+  --motion-fast: 250ms;
+  --motion-slow: 400ms;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background: var(--color-bg);
+    color: var(--color-fg);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-bg);
+    background-image: radial-gradient(rgba(28, 25, 21, 0.045) 0.7px, transparent 0.7px);
+    background-size: 18px 18px;
+    min-height: 100dvh;
+    color: var(--color-fg);
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+    font-family: var(--font-display);
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@utility font-arabic {
+  font-family: var(--font-arabic);
+}
+
+@utility font-display {
+  font-family: var(--font-display);
+}
+
+.ar-verse {
+  font-family: var(--font-arabic);
+  direction: rtl;
+  text-align: right;
+  line-height: 2.05;
+  font-feature-settings: "locl";
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
