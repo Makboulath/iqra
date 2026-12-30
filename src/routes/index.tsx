@@ -1,6 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, BookOpen, Flame, Gauge, Grid3x3 } from "lucide-react";
-import { StarMark } from "@/components/ornament";
 import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
 import { currentLessonId, practicedToday, useProgress } from "@/lib/progress-store";
@@ -20,11 +19,10 @@ function Onboarding() {
   const onboard = useProgress((s) => s.onboard);
   return (
     <div className="mx-auto max-w-md py-2">
-      <StarMark className="size-10" />
-      <p className="mt-6 font-arabic text-3xl text-accent" dir="rtl">
+      <p className="pt-6 text-center font-arabic text-[clamp(8rem,44vw,13rem)] leading-[1.35] text-accent" dir="rtl" lang="ar">
         اقْرَأْ
       </p>
-      <h1 className="mt-3 font-display text-4xl tracking-tight">Iqra</h1>
+      <h1 className="mt-2 font-display text-4xl tracking-tight">Iqra</h1>
       <p className="mt-4 text-lg leading-relaxed text-fg/85">
         Tu sais déjà lire, mais ce n’est pas encore facile, ni rapide. Deux pistes, sur le même
         appareil.

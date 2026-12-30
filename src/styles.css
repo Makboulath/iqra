@@ -2,24 +2,24 @@
 @import "tw-animate-css";
 
 @theme {
-  --color-bg: #f3eee6;
-  --color-surface: #fbfaf6;
-  --color-paper: #f7f2ea;
+  --color-bg: #ffffff;
+  --color-surface: #f4f7f5;
+  --color-paper: #f4f7f5;
   --color-fg: #1c1915;
-  --color-muted: #6b655c;
-  --color-subtle: #8a847a;
+  --color-muted: #565149;
+  --color-subtle: #6a645a;
   --color-accent: #24564a;
   --color-accent-hover: #1c453b;
   --color-accent-fg: #f6f1e8;
   --color-accent-soft: #dce8e3;
-  --color-border: #e4ddd2;
+  --color-border: #dde4e0;
   --color-success: #2f6b4f;
   --color-success-soft: #dce8e0;
   --color-danger: #8f3a32;
   --color-danger-soft: #f3e4e1;
   --color-ring: #24564a;
 
-  --font-display: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --font-display: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
   --font-sans: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
   --font-arabic: "Noto Naskh Arabic", "Amiri", "Times New Roman", serif;
 
@@ -54,8 +54,6 @@
   body {
     font-family: var(--font-sans);
     background-color: var(--color-bg);
-    background-image: radial-gradient(rgba(28, 25, 21, 0.045) 0.7px, transparent 0.7px);
-    background-size: 18px 18px;
     min-height: 100dvh;
     color: var(--color-fg);
   }
@@ -83,6 +81,7 @@
 
 @utility font-display {
   font-family: var(--font-display);
+  font-weight: 600;
 }
 
 .ar-verse {
